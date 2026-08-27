@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "enabled": true,
+      "key": "CodexProbe",
+      "nameZh": "Codex 测试卡",
+      "nameEn": "Codex Probe",
+      "descriptionZh": "抽2张牌。（Mod 验证卡）",
+      "descriptionEn": "Draw 2 cards. (Mod verification card)",
+      "leftTabs": [true, true, false],
+      "rightTabs": [false, false, true],
+      "effects": ["CodexDraw2Self"],
+      "decks": ["All", "Basic", "CustomOriginal", "Highlander"],
+      "templateCardId": null
+    }
+  ]
+}

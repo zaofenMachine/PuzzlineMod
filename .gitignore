@@ -1,0 +1,34 @@
+# Puzzline and third-party runtime files
+/Puzzline/
+/.tools/
+
+# Reverse-engineering output (contains decompiled game code)
+/analysis/decompiled/
+/analysis/inspect_localization.py
+
+# Published binaries and future release staging
+/CardEditor/
+/artifacts/
+/release/
+/releases/
+
+# .NET build output
+**/bin/
+**/obj/
+*.dll
+*.exe
+*.pdb
+*.deps.json
+
+# Runtime output and local-only data
+*.log
+*.cache
+puzzline-more-cards.json
+
+# IDE and operating-system files
+.vs/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

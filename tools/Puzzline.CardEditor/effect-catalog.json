@@ -1,0 +1,2338 @@
+{
+  "version": 1,
+  "generatedFrom": "Assembly-CSharp/Room/CardEffect.cs",
+  "ordinaryCardEffectCount": 179,
+  "selectableEffectCount": 180,
+  "tutorialEffectCount": 7,
+  "globalEffectCount": 5,
+  "timingCount": 15,
+  "timings": [
+    "AfterPlayCard",
+    "Cleanup",
+    "GoNextPlayer",
+    "SetOnPlayTriggerCount",
+    "OnGoing",
+    "OnPassTurn",
+    "OnPlay",
+    "OnDiscard",
+    "OnBoard",
+    "OnPassed",
+    "StartOfGame",
+    "StartOfTurn",
+    "EndOfTurn",
+    "CheckWinCondition",
+    "OnDraw"
+  ],
+  "effects": [
+    {
+      "id": "AlchemyCauldron",
+      "sourceField": "AlchemyCauldron",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "AllShuffle",
+      "sourceField": "AllShuffle",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Alpha",
+      "sourceField": "Alpha",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Beta",
+      "sourceField": "Beta",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Omega",
+      "sourceField": "Omega",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "AncientRing",
+      "sourceField": "AncientRing",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Attack",
+      "sourceField": "Attack",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "ArcaneOrb",
+      "sourceField": "ArcaneOrb",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Assist",
+      "sourceField": "Assist",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "BackPass",
+      "sourceField": "BackPass",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "BalefulCharity",
+      "sourceField": "BalefulCharity",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "BellOfSalvation",
+      "sourceField": "BellOfSalvation",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "BigFailure",
+      "sourceField": "BigFailure",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "BlackBox",
+      "sourceField": "BlackBox",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "涉及场地卡或场地状态",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "BlackMagic",
+      "sourceField": "BlackMagic",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Blacksmith",
+      "sourceField": "Blacksmith",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "BlackPaint",
+      "sourceField": "BlackPaint",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Blessing",
+      "sourceField": "Blessing",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Blower",
+      "sourceField": "Blower",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Bonfire",
+      "sourceField": "Bonfire",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Butterfly",
+      "sourceField": "Butterfly",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Casting",
+      "sourceField": "Casting",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Cataclysm",
+      "sourceField": "Cataclysm",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Cave",
+      "sourceField": "Cave",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Chalice",
+      "sourceField": "Chalice",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "ChaosWorld",
+      "sourceField": "ChaosWorld",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "CleansingRay",
+      "sourceField": "CleansingRay",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Clockworks",
+      "sourceField": "Clockworks",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Clone",
+      "sourceField": "Clone",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Confusion",
+      "sourceField": "Confusion",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "CoinFlip",
+      "sourceField": "CoinFlip",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Copy",
+      "sourceField": "Copy",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Crossroad",
+      "sourceField": "Crossroad",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "CrystalOfPower",
+      "sourceField": "CrystalOfPower",
+      "timings": [
+        "EndOfTurn"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "CursedCoin",
+      "sourceField": "CursedCoin",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "CutOut",
+      "sourceField": "CutOut",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "DarkAmulet",
+      "sourceField": "DarkAmulet",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "DarkFlame",
+      "sourceField": "DarkFlame",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Death",
+      "sourceField": "Death",
+      "timings": [
+        "OnBoard",
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "DeathScythe",
+      "sourceField": "DeathScythe",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Dejavu",
+      "sourceField": "Dejavu",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "DeliveryBox",
+      "sourceField": "DeliveryBox",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "DemonicBargain",
+      "sourceField": "DemonicBargain",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Distortion",
+      "sourceField": "Distortion",
+      "timings": [
+        "OnBoard",
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Doom",
+      "sourceField": "Doom",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Draw1",
+      "sourceField": "Draw1",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Draw2",
+      "sourceField": "Draw2",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Dreamcatcher",
+      "sourceField": "Dreamcatcher",
+      "timings": [
+        "OnDiscard"
+      ],
+      "operationKinds": [
+        "Event"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Drill",
+      "sourceField": "Drill",
+      "timings": [
+        "OnGoing",
+        "StartOfTurn"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Dungeon",
+      "sourceField": "Dungeon",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "EnvyDoll",
+      "sourceField": "EnvyDoll",
+      "timings": [
+        "OnDiscard"
+      ],
+      "operationKinds": [
+        "Event"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "EpicSword",
+      "sourceField": "EpicSword",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Everstone",
+      "sourceField": "Everstone",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Excavation",
+      "sourceField": "Excavation",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "UselessCard",
+      "sourceField": "UselessCard",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "InvincibleCard",
+      "sourceField": "InvincibleCard",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Explore",
+      "sourceField": "Explore",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "涉及场地卡或场地状态",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Fanfare",
+      "sourceField": "Fanfare",
+      "timings": [
+        "OnBoard"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Failure",
+      "sourceField": "Failure",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Feast",
+      "sourceField": "Feast",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Fetters",
+      "sourceField": "Fetters",
+      "timings": [
+        "OnBoard",
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "FleaMarket",
+      "sourceField": "FleaMarket",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Flood",
+      "sourceField": "Flood",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "ForgingHammer",
+      "sourceField": "ForgingHammer",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "ForkInTheRoad",
+      "sourceField": "ForkInTheRoad",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "FortuneWheel",
+      "sourceField": "FortuneWheel",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Fortune",
+      "sourceField": "Fortune",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "FortuneCookie",
+      "sourceField": "FortuneCookie",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Gamble",
+      "sourceField": "Gamble",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "SacredGoblet",
+      "sourceField": "SacredGoblet",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "TakeAway",
+      "sourceField": "TakeAway",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "LightAFire",
+      "sourceField": "LightAFire",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "GoldenApple",
+      "sourceField": "GoldenApple",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "GoldenSeed",
+      "sourceField": "GoldenSeed",
+      "timings": [
+        "OnGoing",
+        "StartOfTurn"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "GoldenAxe",
+      "sourceField": "GoldenAxe",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Grudge",
+      "sourceField": "Grudge",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Gust",
+      "sourceField": "Gust",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Handcuffs",
+      "sourceField": "Handcuffs",
+      "timings": [
+        "OnBoard",
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "HandDestruction",
+      "sourceField": "HandDestruction",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "HauntedHouse",
+      "sourceField": "HauntedHouse",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "HeavyStorm",
+      "sourceField": "HeavyStorm",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "HolePunch",
+      "sourceField": "HolePunch",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "HolyWater",
+      "sourceField": "HolyWater",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Jail",
+      "sourceField": "Jail",
+      "timings": [
+        "OnBoard"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Jealousy",
+      "sourceField": "Jealousy",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Joker",
+      "sourceField": "Joker",
+      "timings": [
+        "OnPassTurn"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Judgment",
+      "sourceField": "Judgment",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "JustACard",
+      "sourceField": "JustACard",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Justice",
+      "sourceField": "Justice",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Laboratory",
+      "sourceField": "Laboratory",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "LonelyThrone",
+      "sourceField": "LonelyThrone",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "LuckyClover",
+      "sourceField": "LuckyClover",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "MagicHourglass",
+      "sourceField": "MagicHourglass",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "MagicFeather",
+      "sourceField": "MagicFeather",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "MagicScroll",
+      "sourceField": "MagicScroll",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Fire",
+      "sourceField": "Fire",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Ice",
+      "sourceField": "Ice",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Masquerade",
+      "sourceField": "Masquerade",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "MysteryBox",
+      "sourceField": "MysteryBox",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Meditate",
+      "sourceField": "Meditate",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Mimic",
+      "sourceField": "Mimic",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Mine",
+      "sourceField": "Mine",
+      "timings": [
+        "OnDiscard"
+      ],
+      "operationKinds": [
+        "Event"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Miracle",
+      "sourceField": "Miracle",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "MirrorOfTruth",
+      "sourceField": "MirrorOfTruth",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "ModRod",
+      "sourceField": "ModRod",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "MysteryRuin",
+      "sourceField": "MysteryRuin",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Nightmare",
+      "sourceField": "Nightmare",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Oasis",
+      "sourceField": "Oasis",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "OddRunestone",
+      "sourceField": "OddRunestone",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Offering",
+      "sourceField": "Offering",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Omamori",
+      "sourceField": "Omamori",
+      "timings": [
+        "OnPassTurn"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Omen",
+      "sourceField": "Omen",
+      "timings": [
+        "OnGoing",
+        "StartOfTurn"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Opt",
+      "sourceField": "Opt",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "PairAnnihilation",
+      "sourceField": "PairAnnihilation",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "PlanARoute",
+      "sourceField": "PlanARoute",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Peace",
+      "sourceField": "Peace",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "PendulumOfMercy",
+      "sourceField": "PendulumOfMercy",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Perfectionism",
+      "sourceField": "Perfectionism",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "PerfectFit",
+      "sourceField": "PerfectFit",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "PhilosophersStone",
+      "sourceField": "PhilosophersStone",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Phoenix",
+      "sourceField": "Phoenix",
+      "timings": [
+        "OnGoing",
+        "StartOfTurn"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "PhoenixEgg",
+      "sourceField": "PhoenixEgg",
+      "timings": [
+        "OnGoing",
+        "StartOfTurn"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "PirateHook",
+      "sourceField": "PirateHook",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Pray",
+      "sourceField": "Pray",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "涉及场地卡或场地状态",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Present",
+      "sourceField": "Present",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "PropheticCrystal",
+      "sourceField": "PropheticCrystal",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "涉及场地卡或场地状态",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Punishment",
+      "sourceField": "Punishment",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Mercy",
+      "sourceField": "Mercy",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "PuzzleBox",
+      "sourceField": "PuzzleBox",
+      "timings": [
+        "OnBoard"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Reassemble",
+      "sourceField": "Reassemble",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Refresh",
+      "sourceField": "Refresh",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Recycle",
+      "sourceField": "Recycle",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Reverse",
+      "sourceField": "Reverse",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "ResonanceOrb",
+      "sourceField": "ResonanceOrb",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Rewind",
+      "sourceField": "Rewind",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Rotation",
+      "sourceField": "Rotation",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Salvation",
+      "sourceField": "Salvation",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "ScrollOfSwap",
+      "sourceField": "ScrollOfSwap",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "ShapeSwap",
+      "sourceField": "ShapeSwap",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "ShootingStar",
+      "sourceField": "ShootingStar",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "ShinyTreasure",
+      "sourceField": "ShinyTreasure",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Skip",
+      "sourceField": "Skip",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "SolitaryIsland",
+      "sourceField": "SolitaryIsland",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Specimen",
+      "sourceField": "Specimen",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "SpecimenBottle",
+      "sourceField": "SpecimenBottle",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "StarCompass",
+      "sourceField": "StarCompass",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "StoneThrowing",
+      "sourceField": "StoneThrowing",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "StrangeKey",
+      "sourceField": "StrangeKey",
+      "timings": [
+        "OnBoard",
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "SurpriseBox",
+      "sourceField": "SurpriseBox",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "SummoningPortal",
+      "sourceField": "SummoningPortal",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Temple",
+      "sourceField": "Temple",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "TheBestCard",
+      "sourceField": "TheBestCard",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "TheBlueBird",
+      "sourceField": "TheBlueBird",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "TimeBomb",
+      "sourceField": "TimeBomb",
+      "timings": [
+        "OnGoing",
+        "StartOfTurn"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [
+        "涉及场地卡或场地状态"
+      ],
+      "custom": false
+    },
+    {
+      "id": "TimeWarp",
+      "sourceField": "TimeWarp",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Tithe",
+      "sourceField": "Tithe",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Tornado",
+      "sourceField": "Tornado",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Touch",
+      "sourceField": "Touch",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "TradeShip",
+      "sourceField": "TradeShip",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Trap",
+      "sourceField": "Trap",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "TransferPortal",
+      "sourceField": "TransferPortal",
+      "timings": [
+        "OnGoing",
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered",
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Transmogrifier",
+      "sourceField": "Transmogrifier",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Trash",
+      "sourceField": "Trash",
+      "timings": [
+        "OnPassed"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "TreasureMap",
+      "sourceField": "TreasureMap",
+      "timings": [
+        "AfterPlayCard",
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Triggered",
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "TreasureVault",
+      "sourceField": "TreasureVault",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整"
+      ],
+      "custom": false
+    },
+    {
+      "id": "TridentCard",
+      "sourceField": "TridentCard",
+      "timings": [
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "UNO",
+      "sourceField": "UNO",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "UnstableCore",
+      "sourceField": "UnstableCore",
+      "timings": [
+        "StartOfGame",
+        "StartOfTurn"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Victory",
+      "sourceField": "Victory",
+      "timings": [
+        "OnBoard",
+        "OnGoing"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "VoidStaff",
+      "sourceField": "VoidStaff",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "Windfall",
+      "sourceField": "Windfall",
+      "timings": [
+        "OnDraw",
+        "StartOfTurn"
+      ],
+      "operationKinds": [
+        "Independent"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "WingBoots",
+      "sourceField": "WingBoots",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "WishLamp",
+      "sourceField": "WishLamp",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "依赖原卡名称或引用卡；组合到新卡上可能不完整",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "WitchPotion",
+      "sourceField": "WitchPotion",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Wormhole",
+      "sourceField": "Wormhole",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "WoodcuttersAxe",
+      "sourceField": "WoodcuttersAxe",
+      "timings": [
+        "OnDiscard"
+      ],
+      "operationKinds": [
+        "Event"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "Zombie",
+      "sourceField": "Zombie",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": false
+    },
+    {
+      "id": "DebugDiscard",
+      "sourceField": "DebugDiscard",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "调试效果，不建议用于普通卡牌",
+        "包含玩家选择流程，联机时需所有玩家配置一致"
+      ],
+      "custom": false
+    },
+    {
+      "id": "DebugHide",
+      "sourceField": "DebugHide",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [
+        "调试效果，不建议用于普通卡牌"
+      ],
+      "custom": false
+    },
+    {
+      "id": "CodexDraw2Self",
+      "sourceField": "Puzzline.MoreCards",
+      "timings": [
+        "OnPlay"
+      ],
+      "operationKinds": [
+        "Triggered"
+      ],
+      "warnings": [],
+      "custom": true
+    }
+  ]
+}
